@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e ' *)",
+      "Bash(node --check assets/js/main.js)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}, content-type: %{content_type}, size: %{size_download} bytes\\\\n\" http://localhost:5391/assets/media/montagem.mp4)",
+      "Bash(grep -v \"\\\\.css$\")",
+      "Bash(node *)",
+      "Bash(curl -s 'https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Mono:wght@300;400;500&display=swap' -H 'User-Agent: Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/125.0.0.0 Safari/537.36' -o 'C:\\\\Users\\\\yurio\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-yurio-Projetos-LandingPages-olivim-films-lp\\\\d864e365-b3b2-4c72-ba81-00351b8955a9\\\\scratchpad\\\\google-fonts.css')",
+      "Bash(mkdir -p \"C:\\\\Users\\\\yurio\\\\Projetos\\\\LandingPages\\\\olivim-films-lp\\\\assets\\\\fonts\")",
+      "Bash(curl -sL -o archivo-variable-latin.woff2 \"https://fonts.gstatic.com/s/archivo/v25/k3kQo8UDI-1M0wlSfdnoLg.woff2\")",
+      "Bash(curl -sL -o dmmono-300-latin.woff2 \"https://fonts.gstatic.com/s/dmmono/v16/aFTR7PB1QTsUX8KYvrGyEYOtbQ.woff2\")",
+      "Bash(curl -sL -o dmmono-400-latin.woff2 \"https://fonts.gstatic.com/s/dmmono/v16/aFTU7PB1QTsUX8KYthqQBA.woff2\")",
+      "Bash(curl -sL -o dmmono-500-latin.woff2 \"https://fonts.gstatic.com/s/dmmono/v16/aFTR7PB1QTsUX8KYvumzEYOtbQ.woff2\")",
+      "Bash(pkill -f \"serve \\\\.\")",
+      "Bash(pkill -f \"npx serve\")",
+      "Bash(rm -f \"C:\\\\Users\\\\yurio\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-yurio-Projetos-LandingPages-olivim-films-lp\\\\d864e365-b3b2-4c72-ba81-00351b8955a9\\\\scratchpad\\\\contrast-check.js\" \"C:\\\\Users\\\\yurio\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-yurio-Projetos-LandingPages-olivim-films-lp\\\\d864e365-b3b2-4c72-ba81-00351b8955a9\\\\scratchpad\\\\contrast-fix.js\")",
+      "Bash(npm ls *)"
+    ]
+  }
+}
